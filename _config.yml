@@ -1,0 +1,4 @@
+title: dsh-boot-splash
+description: DSH 开机动画插件 — 启动时全屏播放片头动画，两处停等确认，可跳过。
+theme: jekyll-theme-primer
+show_downloads: true
