@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "开机动画",
+    "description": "启动时在窗口上播放 ARK-01 开机片：前两处停顿等你按空格或回车，之后自动播完，右上角可跳过。",
+    "detail": "docs/DESIGN.md"
+  }
+}

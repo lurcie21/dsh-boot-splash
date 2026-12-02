@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Boot splash",
+    "description": "Plays the ARK-01 boot film over the window at startup: two confirmation holds, then auto-play, with a skip control.",
+    "detail": "docs/DESIGN.md"
+  }
+}

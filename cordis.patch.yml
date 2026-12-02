@@ -1,0 +1,6 @@
+# One row: this package's Host half serves the film over the browser connection
+# channel. The package.json `dsh.client` block makes the Web app load ./client,
+# whose occupant renders the splash in the frame-wide `shell.overlay` slot.
+- insert:
+    - id: dsh-boot-splash
+      name: dsh-boot-splash

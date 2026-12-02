@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+dsh-boot-splash.ndjson
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
