@@ -52,6 +52,21 @@
    安装记录的是这个路径）；
 3. 同方式一第 2、3 步。
 
+### 方式三：从 npm 安装
+
+已发布到 npm：[`dsh-boot-splash`](https://www.npmjs.com/package/dsh-boot-splash)。
+
+1. 在 DSH 里调用：
+
+   ```
+   plugin_manager  action=install_bundle  target=dsh-boot-splash@1.0.0
+   ```
+
+2. 重启 DSH（或刷新窗口）。
+
+npm 包内已包含同样的 13 个文件（含 `media/boot.mp4` 与 `media/poster.jpg`），
+安装路径由 DSH 的包管理器维护，升级用 `target=dsh-boot-splash@<新版本>` 即可。
+
 ## 使用
 
 装好即可，无需配置。三个开关：
